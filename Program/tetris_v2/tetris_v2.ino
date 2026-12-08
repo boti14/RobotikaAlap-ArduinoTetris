@@ -7,7 +7,7 @@
 // --- HARDVER KONFIGURÁCIÓ ---
 #define TFT_CS     10
 #define TFT_DC      9
-#define BUTTON_PIN  4   // D4 gomb
+#define BUTTON_PIN  A2  
 #define BUZZER_PIN  5   
 
 // ILI9341 TFT Kijelző (240x320)
